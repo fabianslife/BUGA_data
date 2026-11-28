@@ -2,14 +2,14 @@
 
 ## **Overview**
 
-Welcome to the repository of the BUGA 23 Chatbot Interaction Dataset. This dataset comprises conversations recorded from March to September during the Bundesgartenschau (BUGA) 2023 event in Mannheim, Germany. It features 4.423 interactions between visitors and a virtual medical chatbot presented through an avatar within a telephone booth setup.
+Welcome to the repository of the BUGA 23 Chatbot Interaction Dataset. This dataset comprises conversations recorded from 14 April to 8 October 2023 during the Bundesgartenschau (BUGA) 2023 event in Mannheim, Germany. It contains 4,346 conversation files (sessions) between visitors and a virtual medical chatbot presented through an avatar within a telephone booth setup. Not every file contains a transcribed visitor utterance (see Issues).
 
 ## **Dataset Description**
 
 The dataset includes:
 
 + CSV Format Files: Each conversation is structured in CSV format, detailing the dialogue between the chatbot and users.
-+ Timeframe: Data was collected from March to September 2023.
++ Timeframe: Data was collected from 14 April to 8 October 2023.
 Focus on Medical Queries: The chatbot was primarily prompted for medical questions, offering insights into public health-related inquiries and responses.
 + Languages: The users had the coice to lead their conversation in German, English or Spanish. The languge is marked at the end of the file name.
 
